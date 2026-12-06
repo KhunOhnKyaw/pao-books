@@ -1,16 +1,9 @@
 [
   {
     "id": "1",
-    "title_pao": "ဓမ္မပဒ (၃)",
-    "title_eng": "Dhammapada 3",
-    "category": "ပအိုဝ်ႏ",
-    "pdfUrl": "https://raw.githubusercontent.com/KhunOhnKyaw/pao-books/main/DujaRak.pdf"
-  },
-  {
-    "id": "2",
-    "title_pao": "ဓမ္မပဒ (၃)",
-    "title_eng": "Dhammapada 3",
-    "category": "ပအိုဝ်ႏ",
+    "title_pao": "မင်္ဂလာႏဗိုတုဲင်",
+    "title_eng": "Mangalarbotai",
+    "category": "လိတ်ပအိုဝ်ႏ",
     "pdfUrl": "https://raw.githubusercontent.com/KhunOhnKyaw/pao-books/main/SujaRak.pdf"
   }
 ]
