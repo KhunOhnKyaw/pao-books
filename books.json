@@ -1,8 +1,14 @@
 [
   {
     "id": "book_1",
-    "title": "နမူနာ လိတ်စောင်ႏပအိုဝ်ႏ",
+    "title": "DujaRak",
     "category": "ပအိုဝ်ႏ",
-    "pdfUrl": "https://raw.githubusercontent.com/KhunOhnKyaw/pao-books/main/sample.pdf"
+    "pdfUrl": "https://raw.githubusercontent.com/KhunOhnKyaw/pao-books/main/DujaRak.pdf"
+  },
+  {
+    "id": "book_2",
+    "title": "SujaRak",
+    "category": "ပအိုဝ်ႏ",
+    "pdfUrl": "https://raw.githubusercontent.com/KhunOhnKyaw/pao-books/main/SujaRak.pdf"
   }
 ]
